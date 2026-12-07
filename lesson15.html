@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 15 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 15 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L15 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L15";
+const LESSON_NUM = 15;
+const QUESTIONS = [
+{"q": "When Caitlin's father got a new job, the family had to ____________ to Florida.", "o": ["location", "relocate", "stay local", "locomotion"], "a": 1},
+{"q": "Living inside the city limits was one ____________ Mac had to satisfy in order to enter the contest.", "o": ["technique", "technician", "technology", "technicality"], "a": 3},
+{"q": "Our ____________ branch library is the one on Jefferson Street.", "o": ["local", "location", "relocate", "locating"], "a": 0},
+{"q": "New ____________ makes it possible for garage workers to run smog checks quickly.", "o": ["technician", "technicality", "technology", "technically"], "a": 2},
+{"q": "Which of the following involves mastering many techniques?", "o": ["listening to a car radio", "watching television", "figure skating", "fixing a broken shoelace"], "a": 2},
+{"q": "Which of the following words is a synonym for location?", "o": ["movement", "nearby", "transferring", "site"], "a": 3},
+{"q": "What is a technician?", "o": ["a skill developed through practice", "someone who does skilled work in a specific job", "a mechanical means of doing something", "a scientific idea about how to do something"], "a": 3},
+{"q": "Which of the following is a common means of locomotion?", "o": ["railroad tracks", "an engine", "a bus", "a zigzagging road"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

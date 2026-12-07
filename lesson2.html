@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 - Lesson 2 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 2 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L2 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L2";
+const LESSON_NUM = 2;
+const QUESTIONS = [
+{"q": "Some lawn mowers have __________ that run on gasoline.", "o": ["motions", "motors", "numerators", "motives"], "a": 1},
+{"q": "After the wind blew Daudi's essay off the table, the pages were no longer in __________ order.", "o": ["motionless", "numerous", "numerals", "numerical"], "a": 3},
+{"q": "We check into a motel when we __________.", "o": ["ride motorcycles", "have hidden reasons for doing something", "are on the move from place to place", "have been still for a long time"], "a": 2},
+{"q": "When you change 50% to a fraction, the __________ is usually 1.", "o": ["numeral", "number", "numerator", "numerical"], "a": 2},
+{"q": "Which word best describes a cat watching a mouse hole?", "o": ["motioning", "motivating", "motionless", "motiveless"], "a": 2},
+{"q": "What must you figure out to understand why some people are rude?", "o": ["what feelings motivate them", "why they are motionless", "what their numerous habits are", "what their motions are"], "a": 0},
+{"q": "Which is the best example of something numerous?", "o": ["five apples on a plate", "a fraction", "four pages arranged in order", "the stars in the sky"], "a": 3},
+{"q": "What is a motive?", "o": ["a movement made with the hands", "a place to stay when traveling", "a reason for acting", "the engine of a car"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

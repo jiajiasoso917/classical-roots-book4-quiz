@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 9 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 9 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L9 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L9";
+const LESSON_NUM = 9;
+const QUESTIONS = [
+{"q": "The librarian asked Juan to ______ the materials he needed.", "o": ["special", "specific", "specify", "specialist"], "a": 2},
+{"q": "Our family arrived early, thanks to Dad's ______ with the roads.", "o": ["specialty", "familiarized", "specialize", "familiarity"], "a": 3},
+{"q": "You can't log on to this computer without a ______ password.", "o": ["familiar", "specific", "familiarized", "specialist"], "a": 1},
+{"q": "Dr. Allen's ______ is treating eye problems.", "o": ["specific", "specify", "specialty", "specialists"], "a": 2},
+{"q": "Which of the following is a species?", "o": ["lizard", "forest", "vehicle", "zoo"], "a": 0},
+{"q": "What are most people likely to be familiar with?", "o": ["their own neighborhoods", "New York City and its outskirts", "the French language", "the many varieties of insects"], "a": 0},
+{"q": "Which of the following is a specialist?", "o": ["someone who is good at baseball, drawing, and math", "someone who studies and knows a great deal about tropical fish", "someone who travels in special and unusual places", "someone who is very, very fond of picnics"], "a": 1},
+{"q": "Which is the best way to familiarize yourself with a new community?", "o": ["make a new friend in the house next door", "invite your cousins for a visit", "explore it and find out where everything is", "read an encyclopedia article"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

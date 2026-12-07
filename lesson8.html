@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 8 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 8 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L8 &nbsp;·&nbsp; Questions: 20 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L8";
+const LESSON_NUM = 8;
+const QUESTIONS = [
+{"q": "Don't throw away a ____________ coat just because it looks a little shabby.", "o": ["serviceable", "reserved", "deserved", "serviced"], "a": 0},
+{"q": "The ____________ threw the volleyball into the air and hit it hard.", "o": ["serving", "service", "servant", "server"], "a": 3},
+{"q": "Expect ____________ temperatures today, from very cool in the morning to hot in the afternoon.", "o": ["variable", "variety", "variation", "varieties"], "a": 0},
+{"q": "When Joji ____________ his grip on the leash, the dog jerked it out of his hand.", "o": ["eased", "disease", "uneasy", "easing"], "a": 0},
+{"q": "Because Samuel writes so well, we expect him to be a ____________ in the essay contest.", "o": ["finale", "finish", "final", "finalist"], "a": 3},
+{"q": "As the concert ended, a firework display was part of the grand ____________.", "o": ["final", "finite", "finally", "finale"], "a": 3},
+{"q": "A speck of dust is a good example of a ____________.", "o": ["partial", "particular", "particle", "partition"], "a": 2},
+{"q": "A wide knowledge of the world is often the result of ____________.", "o": ["studiousness", "being particular", "being an understudy", "a partial reading of a book"], "a": 0},
+{"q": "Some of the snow was turned to slush by a ____________ thaw.", "o": ["partial", "particle", "particular", "partly"], "a": 0},
+{"q": "The ____________ of the Dakota Territory created North and South Dakota as well as parts of three other states.", "o": ["particle", "partition", "participle", "parting"], "a": 1},
+{"q": "Which phrase is closest in meaning to easiest?", "o": ["with the least amount of effort", "in an quiet mood", "without moving", "at the very end"], "a": 0},
+{"q": "What is an unfinished bookcase?", "o": ["one that is half full of books", "one that needs no more work done on it", "one that still needs to be painted", "one that is for use in a store display"], "a": 2},
+{"q": "What does the word particular mean?", "o": ["made of many small parts", "special and unique", "fond of someone or something", "incomplete"], "a": 1},
+{"q": "Which of the following is a variation of one-half?", "o": ["a numerator", "one plus two", "fifty percent", "all"], "a": 2},
+{"q": "Where would you hope to find a lot of variety?", "o": ["in a sack of lemons", "on a restaurant menu", "in a bouquet of daisies", "in a carton of eggs"], "a": 1},
+{"q": "What could cause you to deserve being sent to stay in your room?", "o": ["your brother's fib that you were the one who broke the window", "your rudeness at the dinner table", "four A's on your report card", "an unfair punishment"], "a": 1},
+{"q": "What is the best way to rephrase \"It finally began to rain\"?", "o": ["At the end of an hour, it began to rain.", "After a long time, it began to rain.", "Toward the end of the morning, it began to rain.", "Making a grand display, the rain began."], "a": 1},
+{"q": "How do people with various interests enjoy themselves?", "o": ["by getting an in-depth understanding of one subject", "by learning about the differences among a group of similar things", "by taking part in a wide range of activities", "by doing things differently from other people"], "a": 2},
+{"q": "Which definition fits the word studio?", "o": ["something that is studied", "a person who can take the place of an actor", "a place where something is created", "a place where art supplies are sold"], "a": 2},
+{"q": "What must an understudy be able to do?", "o": ["learn material well enough to pass a test", "help someone else study", "remember the lines of a character in a play", "take the place of another student"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

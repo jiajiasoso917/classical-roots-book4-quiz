@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 6 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 6 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L6 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L6";
+const LESSON_NUM = 6;
+const QUESTIONS = [
+{"q": "The weather will be mostly clear with ____________ cloudiness.", "o": ["variable", "various", "serviceable", "deserved"], "a": 0},
+{"q": "Our connection to the Web goes through a local ____________.", "o": ["variety", "variation", "server", "servant"], "a": 2},
+{"q": "For our International Potluck, we will offer foods from a ____________ of cultures.", "o": ["service", "variety", "variation", "server"], "a": 1},
+{"q": "Those boots may be scuffed but they are still ____________.", "o": ["variable", "serviced", "various", "serviceable"], "a": 3},
+{"q": "Where might you expect to find a lot of variation?", "o": ["among different types of roses", "in grains of rice", "in a person who waits on tables", "in a box of white chalk"], "a": 0},
+{"q": "What is the meaning of deserve?", "o": ["do work for others", "have a right to", "show shyness", "be useful"], "a": 1},
+{"q": "If you want various opinions, what should you do?", "o": ["interview a few people who share the same beliefs", "ask your closest friend", "talk to a friend who disagrees with you", "talk to many people who are different from one another"], "a": 3},
+{"q": "Which worker provides a service?", "o": ["a worker in a milk bottling plant", "a teacher in a public school", "a worker in a car factory", "a toymaker"], "a": 1},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

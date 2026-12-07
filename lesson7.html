@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 7 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 7 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L7 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L7";
+const LESSON_NUM = 7;
+const QUESTIONS = [
+{"q": "Caitlin was given one more day to work on her ____________ project.", "o": ["easiest", "unfinished", "finite", "finale"], "a": 1},
+{"q": "Vincente can swim with ____________ to the raft and back.", "o": ["easy", "easiest", "easily", "ease"], "a": 3},
+{"q": "Don't sell too many tickets, as there are a ____________ number of seats in the auditorium.", "o": ["finite", "final", "finale", "fine"], "a": 0},
+{"q": "When I take a math test, I answer the ____________ questions first.", "o": ["uneasy", "ease", "easiest", "easily"], "a": 2},
+{"q": "Which phrase is closest in meaning to finally?", "o": ["at last", "in no time", "before long", "not long after"], "a": 0},
+{"q": "What is a finalist?", "o": ["someone who performs at the end of a play", "the last big number in a program of music", "someone who is in the last rounds of a contest", "a limited number"], "a": 2},
+{"q": "What might make someone uneasy?", "o": ["lying down on the sofa", "opening a box of cereal", "walking past a fierce-looking dog", "reading about another country"], "a": 2},
+{"q": "When does a show's finale take place?", "o": ["during the middle so that the audience can take a break", "at the very beginning", "after the audience stops clapping and is leaving", "at the very end"], "a": 3},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

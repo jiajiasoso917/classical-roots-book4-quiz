@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 5 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 5 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L5 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L5";
+const LESSON_NUM = 5;
+const QUESTIONS = [
+{"q": "Hiroko is ____________ to stories about pioneer families.", "o": ["partial", "particular", "particle", "principal"], "a": 0},
+{"q": "If Rita is too sick to act, her role can be played by her ____________.", "o": ["partner", "understudy", "studio", "student"], "a": 1},
+{"q": "Spending two hours a night on homework shows ____________.", "o": ["study", "studies", "studious", "studiousness"], "a": 3},
+{"q": "Tomas missed the meeting because he had a dentist's appointment on that ____________ day.", "o": ["partial", "particular", "particle", "principal"], "a": 1},
+{"q": "Who is most likely to work in a studio?", "o": ["a dentist", "a bookseller", "an artist", "a newspaper reporter"], "a": 2},
+{"q": "Which of the following would be considered a particle?", "o": ["a cake crumb", "someone who takes part in a game", "a half wall", "a choice"], "a": 0},
+{"q": "What is one purpose of a partition?", "o": ["to identify something different from the rest", "to name someone who owns a part of a business", "to separate two work areas", "to prepare someone to take the part of an actor or actress"], "a": 2},
+{"q": "What is the purpose of a study partner?", "o": ["to study for long hours", "to set off part of the room for studying space", "to take your place if you are absent", "to study with you"], "a": 3},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

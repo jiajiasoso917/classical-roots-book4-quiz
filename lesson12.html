@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 12 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 12 Test</h1>
+<p>Reviewing Lessons 9–11. Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L12 &nbsp;·&nbsp; Questions: 20 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L12";
+const LESSON_NUM = 12;
+const QUESTIONS = [
+{"q": "Grandmother's doctor sent her to a ______ to have her hearing tested.", "o": ["specialty", "specialist", "species", "specifying"], "a": 1},
+{"q": "You should ______ yourself with the tools before you try to build anything.", "o": ["familiarize", "specify", "familiarity", "specific"], "a": 0},
+{"q": "There are at least 250,000 ______ of beetles on the earth.", "o": ["specialties", "specifies", "species", "specifics"], "a": 2},
+{"q": "Chen's favorite ______ is building models.", "o": ["activity", "actor", "enacting", "officiating"], "a": 0},
+{"q": "Ms. Lozada was the ______ in charge of the Parks Department.", "o": ["activity", "actor", "official", "office"], "a": 2},
+{"q": "Mr. Lam will ______ at the awards ceremony.", "o": ["enact", "officiate", "official", "activities"], "a": 1},
+{"q": "In winter, the squirrels are no longer ______ and may sleep for long periods.", "o": ["actual", "official", "active", "enacted"], "a": 2},
+{"q": "Ariel waited until the merry-go-round was ______ to climb aboard.", "o": ["captured", "a statue", "stationary", "captivated"], "a": 2},
+{"q": "We were ______ by the adorable pup the moment we saw her.", "o": ["captured", "captivated", "captive", "captivity"], "a": 1},
+{"q": "Joanna was unable to ______ the lizard once it escaped.", "o": ["captivate", "captivity", "captive", "recapture"], "a": 3},
+{"q": "Which of the following descriptions is most specific?", "o": ["a book on pet care", "a library book", "a book on caring for your hamster", "the book How to Care for Your Hamster"], "a": 3},
+{"q": "Which is most likely to be a familiar sight to your neighbors?", "o": ["the family who has just moved in", "the new postal carrier", "a woman who walks her dogs at 4:30 p.m. every day", "your visiting grandmother who lives four states away"], "a": 2},
+{"q": "If you want a certain jacket for a birthday gift, what should you specify?", "o": ["the style, color, and size of the one you want", "your hope that the jacket will be in style", "the different kinds of jackets that are for sale", "why you want the jacket"], "a": 0},
+{"q": "Which person is most likely to be called officer?", "o": ["an official in a sport", "someone enacting a scene from pioneer life", "an official in the police department", "someone who is very active in a reading group"], "a": 2},
+{"q": "What is a major aim of an actor?", "o": ["to become the head of a club", "to be good at sports", "to successfully pretend to be someone else", "to be very active"], "a": 2},
+{"q": "Which of the following is closest in meaning to actually?", "o": ["lately", "busily", "truly", "officially"], "a": 2},
+{"q": "Which of the following would someone enact?", "o": ["the part of a trumpeter in a band performance", "a part in a stage play", "a position in a soccer game", "a role as an officer of a hobby club"], "a": 1},
+{"q": "Which remark about a hurricane is understated?", "o": ["It did millions of dollars worth of damage.", "That was some breeze we had come through here last week!", "It was a Class 3 hurricane with winds up to 120 miles per hour.", "Hundreds of people living along the coast lost their homes."], "a": 1},
+{"q": "What is a statue?", "o": ["a work of art painted on a flat surface", "a work of art that can be viewed and touched from all sides", "a short speech by a public official", "a law in record books"], "a": 1},
+{"q": "What might an animal in captivity be doing?", "o": ["migrating during a change in the seasons", "looking for garbage in the outskirts of a town", "roaming in public parklands", "performing in a circus"], "a": 3},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

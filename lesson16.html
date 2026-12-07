@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 16 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 16 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L16 &nbsp;·&nbsp; Questions: 20 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L16";
+const LESSON_NUM = 16;
+const QUESTIONS = [
+{"q": "The idea of space travel is not new, but the ____________ that makes it possible is.", "o": ["technique", "technicality", "technician", "technology"], "a": 3},
+{"q": "In ancient times, Aristotle's ____________ of animals was based on whether they flew, swam, or walked.", "o": ["classical study", "classic traits", "classification", "classified works"], "a": 2},
+{"q": "To ____________ her parents, Mai tried to improve her grades.", "o": ["gratify", "classify", "give gratuity", "provide classification"], "a": 0},
+{"q": "That bus goes to the next state, but this bus is only ____________.", "o": ["relocated", "local", "located", "location"], "a": 1},
+{"q": "Published in 1865, Alice in Wonderland remains a children's ____________.", "o": ["classic", "classical work", "gratuity", "expression of gratitude"], "a": 0},
+{"q": "Bacteria and similar tiny ____________ can be helpful as well as harmful.", "o": ["organists", "organisms", "organs", "organizations"], "a": 1},
+{"q": "When Mom said he could keep the kitten, Chuck expressed his ____________ with a hug.", "o": ["gratuity", "ungrateful", "grateful", "gratitude"], "a": 3},
+{"q": "The ____________ played a merry tune as the children skated around the rink.", "o": ["organist", "organism", "organization", "organizing"], "a": 0},
+{"q": "The newspaper ____________ uncovered proof that the beach water was polluted.", "o": ["probable", "probation", "probe", "probability"], "a": 2},
+{"q": "A dental ____________ cleaned and polished Martin's teeth.", "o": ["technique", "technology", "technician", "technicality"], "a": 2},
+{"q": "Which is closest in meaning to technicality?", "o": ["skillfulness", "minor issue", "the use of engineering to do things", "someone who knows a lot about computers"], "a": 1},
+{"q": "Which of the following is most probable?", "o": ["Someone in your school will get an elephant as a birthday gift.", "You will be given an automobile when you turn twelve.", "At least two students in your grade have last names beginning with S.", "Three people you know will visit Mars in the next two years."], "a": 2},
+{"q": "Which of the following is most likely to be called classical?", "o": ["modern popular music", "the rooms in a school", "a design often seen on vases from ancient Rome", "a new book about Greek history"], "a": 2},
+{"q": "Which best describes someone who never finishes work on time?", "o": ["disorganized", "probable", "organized", "probing"], "a": 0},
+{"q": "What is the location of Los Angeles?", "o": ["freeways", "southern California", "automobiles and buses", "the movie industry"], "a": 1},
+{"q": "Why are gratuities given to some workers?", "o": ["to help them learn more about their jobs", "to thank them for their help and good service", "to encourage them to find new careers", "to celebrate holidays and their birthdays"], "a": 1},
+{"q": "What is a computer technician's job?", "o": ["to write on a computer", "to write about computers", "to fix computer problems", "to draw on a computer"], "a": 2},
+{"q": "Which of the following is most likely to make someone feel ungrateful?", "o": ["a gift that shows no thought was put into it", "a brand-new bicycle", "a surprise birthday party", "a favorite dessert"], "a": 0},
+{"q": "What is a person who relocates doing?", "o": ["traveling often for business reasons", "finding places on a map", "identifying places to work", "moving to another place"], "a": 3},
+{"q": "Which of the following is a system of organization?", "o": ["a building that holds three businesses", "an outline", "a hobby club", "the people in a family"], "a": 1},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

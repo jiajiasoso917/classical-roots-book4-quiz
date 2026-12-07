@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 - Lesson 1 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 1 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L1 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L1";
+const LESSON_NUM = 1;
+const QUESTIONS = [
+{"q": "Carrying an umbrella when it might rain is __________.", "o": ["sensitive", "sensible", "sensational", "senseless"], "a": 1},
+{"q": "Chandra's oldest sister is a college __________.", "o": ["graduate", "grade", "gradual", "graduation"], "a": 0},
+{"q": "In his dream, Julio had the __________ of flying.", "o": ["senses", "sensitive", "sensational", "sensation"], "a": 3},
+{"q": "Mei will join the Peace Corps after __________.", "o": ["graduate", "graduation", "grades", "grading"], "a": 1},
+{"q": "Which is most likely to be done gradually?", "o": ["eating breakfast", "painting a landscape", "reading a postcard", "taking a photograph"], "a": 1},
+{"q": "Which seems like a senseless thing to do?", "o": ["saving up money to buy a bike", "feeling tearful during a sad movie", "walking barefoot in the snow", "having pancakes for breakfast"], "a": 2},
+{"q": "Which word best describes a dog that rescues a drowning child?", "o": ["senseless", "sensitive", "sensible", "sensational"], "a": 3},
+{"q": "Which of the following best describes a sensitive person?", "o": ["one who giggles a lot", "one who bullies other people", "one who sleeps a lot", "one who is upset after losing a game"], "a": 3},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

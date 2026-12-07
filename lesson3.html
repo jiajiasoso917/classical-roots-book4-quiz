@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 - Lesson 3 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 3 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L3 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L3";
+const LESSON_NUM = 3;
+const QUESTIONS = [
+{"q": "In this story, a treasure map is missing, and Sisi goes on a __________ to find it.", "o": ["quest", "questionnaire", "questionable", "question"], "a": 0},
+{"q": "The robin's eggs are a __________ blue.", "o": ["delicious", "questionable", "delicate", "questionnaire"], "a": 2},
+{"q": "The family's picnic at the beach was thoroughly __________.", "o": ["delightful", "delicious", "delicate", "delight"], "a": 0},
+{"q": "After only two weeks of rehearsals, it is __________ whether the cast will be ready to perform.", "o": ["delightful", "delicate", "questionnaire", "questionable"], "a": 3},
+{"q": "What might a delicatessen sell?", "o": ["soap and dog food", "art objects made of glass", "salads and pies", "ice-cream cones and half-gallons of ice cream"], "a": 2},
+{"q": "What may be used to find out certain facts about numerous people?", "o": ["questionable", "questionnaires", "quests", "questing"], "a": 1},
+{"q": "What might a bird find delicious?", "o": ["a birdbath", "a sunny day", "twigs for its nest", "a worm"], "a": 3},
+{"q": "What might strike someone with its delicacy?", "o": ["a shop that sells sandwiches to take out", "a pizza with everything on it", "a miniature castle made of colored glass", "an exciting adventure movie"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 13 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 13 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L13 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L13";
+const LESSON_NUM = 13;
+const QUESTIONS = [
+{"q": "The ____________ cat scratched Ben's arm as he filled its food dish.", "o": ["gratified", "ungrateful", "classified", "gratitude"], "a": 1},
+{"q": "The class studied pictures of the ____________ architecture of ancient Rome.", "o": ["classified", "gratified", "gratifying", "classical"], "a": 3},
+{"q": "Nothing ____________ a teacher like seeing her students excited about learning.", "o": ["classifies", "has gratitude", "gratifies", "makes ungrateful"], "a": 2},
+{"q": "A hydroplane is a difficult vehicle to ____________.", "o": ["gratify", "classify", "make classical", "gratuity"], "a": 1},
+{"q": "What makes a book a classic?", "o": ["It has been enjoyed by many readers for a long time.", "It is written in Greek.", "It can be grouped with other fiction books.", "It contains music that was written centuries ago."], "a": 0},
+{"q": "What could you do to inspire gratitude in someone else?", "o": ["tell a friend a secret about yourself", "help a friend understand a math problem", "eat in a restaurant with a friend", "open a gift"], "a": 1},
+{"q": "What is the most common way to use a classification system?", "o": ["to find the page numbers of information in a book", "to create a map of the school grounds", "to choose music to learn", "to identify different species of mammals"], "a": 3},
+{"q": "Which of the following would expect a gratuity?", "o": ["a student", "a road repair worker", "a restaurant worker", "a member of the city council"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

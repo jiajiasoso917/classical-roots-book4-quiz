@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 10 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 10 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L10 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L10";
+const LESSON_NUM = 10;
+const QUESTIONS = [
+{"q": "The president's job is to ______ at our club meetings.", "o": ["active", "enact", "officer", "officiate"], "a": 3},
+{"q": "Drawing was one ______ that Huyen had a talent for.", "o": ["official", "activity", "office", "active"], "a": 1},
+{"q": "Seven different cities took turns as the Texas Territory's ______ capital.", "o": ["officiated", "actually", "enacted", "official"], "a": 3},
+{"q": "Usually Lila is late, but she was ______ on time today.", "o": ["active", "actively", "official", "actually"], "a": 3},
+{"q": "Which of the following would best be described as active?", "o": ["a student who has quit the science club", "a person who enjoys singing", "an enthusiastic member of a singing group", "a person thinking of joining the science club"], "a": 2},
+{"q": "Which of the following might be enacted in a school auditorium?", "o": ["a speech on school rules", "a skit on the landing of the Mayflower", "a basketball game", "a new paint job for the walls"], "a": 1},
+{"q": "In which group are certain members called officers?", "o": ["farm workers", "library staff", "an army", "bus drivers"], "a": 2},
+{"q": "What is one of the things all actors do?", "o": ["run meetings", "sing with a band", "travel to many different places", "speak lines written for a performance"], "a": 3},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

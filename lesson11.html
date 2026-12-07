@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 11 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 11 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L11 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L11";
+const LESSON_NUM = 11;
+const QUESTIONS = [
+{"q": "In this outdoor game, you must stay ______ until the leader says, \"Move!\"", "o": ["captivated", "stationary", "recaptured", "statue"], "a": 1},
+{"q": "The singer ______ her audience with her beautiful voice.", "o": ["captives", "recaptures", "captivities", "captivates"], "a": 3},
+{"q": "The mayor will make a ______ to the reporters this afternoon.", "o": ["statement", "statue", "station", "state"], "a": 0},
+{"q": "The dolphin was held in ______ at the aquarium until its wounds healed.", "o": ["captivate", "captivity", "captive", "capture"], "a": 1},
+{"q": "What should zookeepers do if a monkey escapes its cage?", "o": ["understate the event", "try to recapture it", "try to captivate it", "become stationary"], "a": 1},
+{"q": "Where are you most likely to see a statue?", "o": ["in an art museum", "in a bookstore", "in the Declaration of Independence", "inside a cage"], "a": 0},
+{"q": "Which of the following is the best definition of understate?", "o": ["tell a lie about an event", "speak lightly of a serious event", "make a speech for the public", "use a sentence that gives a fact"], "a": 1},
+{"q": "Which of the following would be most likely to be called a captive?", "o": ["a pet cat", "a dog that runs free in the country", "a fish in a lake", "a songbird in a cage"], "a": 3},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

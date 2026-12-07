@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 — Lesson 14 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 14 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L14 &nbsp;·&nbsp; Questions: 8 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L14";
+const LESSON_NUM = 14;
+const QUESTIONS = [
+{"q": "The nose is one of the ____________ of our senses.", "o": ["organists", "organisms", "organs", "organizations"], "a": 2},
+{"q": "There is only a slight ____________ that I will finish my essay by Friday.", "o": ["probability", "probable", "probe", "problem"], "a": 0},
+{"q": "The untalented ____________ made his instrument groan and wail.", "o": ["organ", "organist", "organism", "disorganization"], "a": 1},
+{"q": "The forecaster said that rain is ____________ on Friday.", "o": ["probability", "provable", "probably", "probable"], "a": 3},
+{"q": "Which of the following sounds most disorganized?", "o": ["a row of jackets on hangers", "a building that is not used for offices", "a desktop with sloppy piles of papers blending into one another", "an object that is not alive"], "a": 2},
+{"q": "Who might probe a mouth?", "o": ["an actor putting on make-up", "a zoo worker feeding an animal", "a dentist at work", "a boat sailing from a river into the sea"], "a": 2},
+{"q": "Which of the following would be called an organization?", "o": ["a classroom of students", "a species", "a garden", "a company"], "a": 3},
+{"q": "What makes something an organism?", "o": ["being small", "having parts that keep it alive", "being a germ", "being made of different materials"], "a": 1},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

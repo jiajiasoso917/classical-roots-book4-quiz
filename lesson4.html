@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classical Roots 4 - Lesson 4 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>Classical Roots 4 &mdash; Lesson 4 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L4 &nbsp;·&nbsp; Questions: 20 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L4";
+const LESSON_NUM = 4;
+const QUESTIONS = [
+{"q": "Emily Abraham's name was called first at the __________ ceremony.", "o": ["grading", "gradual", "graded", "graduation"], "a": 3},
+{"q": "Young children may give false answers to please you, so you must question them with __________.", "o": ["delight", "delightfulness", "delicacy", "delicate"], "a": 2},
+{"q": "Fear of punishment might __________ some small children to tell lies.", "o": ["remove", "motion", "motivate", "motive"], "a": 2},
+{"q": "The night owl's cry gave the campers a spooky __________.", "o": ["sensing", "sensational", "sensitive", "sensation"], "a": 3},
+{"q": "Smiling, Jun told the people waiting to see the movie that it was truly __________.", "o": ["questionable", "delightful", "delicate", "delighted"], "a": 1},
+{"q": "The special effects in the science-fiction movie were __________.", "o": ["sensible", "sensitive", "senseless", "sensational"], "a": 3},
+{"q": "A motor may also be called __________.", "o": ["an automobile", "a lodge", "a reason", "an engine"], "a": 3},
+{"q": "To learn about his students' likes and dislikes, the teacher handed out a __________.", "o": ["quest", "question", "questionnaire", "questioning"], "a": 2},
+{"q": "The doctor told Emily to keep her broken wrist __________.", "o": ["numerical", "motivated", "motionless", "in motion"], "a": 2},
+{"q": "Ernesto's spicy barbecue sauce is the most __________ I've ever eaten.", "o": ["delicate", "delighted", "delighting", "delicious"], "a": 3},
+{"q": "What can be said about people with numerous talents?", "o": ["They are good at doing math problems.", "It is impossible to count their abilities.", "They are good at many activities.", "They like to arrange things in order."], "a": 2},
+{"q": "When are students ready to graduate?", "o": ["when they finish twelfth grade", "at the age of 14", "when they finish kindergarten", "when they enter twelfth grade"], "a": 0},
+{"q": "Which process happens most gradually?", "o": ["a tornado uprooting trees", "an earthquake cracking open a road", "rain making a sidewalk slick", "wind wearing away rock"], "a": 3},
+{"q": "What do you call a reason for taking action?", "o": ["motivate", "a motor", "a motioning", "a motive"], "a": 3},
+{"q": "What might someone put in numerical order?", "o": ["the volumes of a set of storybooks", "the cost of a movie ticket", "the words in a dictionary", "the distance between two places on a map"], "a": 0},
+{"q": "Why might a museum find a very old drawing questionable?", "o": ["It cost a great deal of money.", "Museum visitors would want to know about it.", "It was drawn with modern inks.", "There was a lot to be learned from it."], "a": 2},
+{"q": "What's the best name for a store selling mostly cold cuts, cheese, and salads?", "o": ["Four Corners Supermarket", "Dave's Delicatessen", "The Delightful Donut Shop", "Connie's Coffee Shop"], "a": 1},
+{"q": "What might a story titled <i>The Quest for the Silver Statue</i> most likely be about?", "o": ["the history of a beautiful statue", "the adventures of someone looking for a missing statue", "the troubles caused by a statue that can answer people's questions", "making a valuable statue"], "a": 1},
+{"q": "Which of the following is most delicate?", "o": ["a dog", "a new hat", "a soap bubble", "a sandwich"], "a": 2},
+{"q": "Which word best describes Sam's plan to clean his room using a garden hose?", "o": ["sensible", "sensitive", "senseless", "sensed"], "a": 2},
+]
+</script>
+<script src="common.js"></script>
+</body>
+</html>
