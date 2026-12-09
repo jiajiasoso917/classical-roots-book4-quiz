@@ -1,8 +1,10 @@
-// ---- Supabase (optional): fill these in when the teacher project is ready.
-// Leave blank and the quiz still works; the student copies the score to send it.
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
-const TEACHER_PASSWORD = "m2teacher"; // teacher page password, change this
+// ---- Supabase: scores are saved to the ww3000-quiz project on submit.
+// If saving fails (offline, project paused), the quiz still works and the
+// student can copy the score to send it.
+const SUPABASE_URL = "https://eevflnkhcramoqaxvooo.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVldmZsbmtoY3JhbW9xYXh2b29vIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMjA0NzEsImV4cCI6MjExMTg5NjQ3MX0.T5_9D7rtUAmsTPzGbrZ7VSXoavaPHI2YyvEx_VRhzQY";
+const BOOK_ID = "classical-roots-book4";
+const TEACHER_PASSWORD = "971013";
 
 
 
@@ -74,10 +76,16 @@ function copyScore(){
   navigator.clipboard.writeText(text).then(()=>alert('Copied! 已复制。'));
 }
 
+// Lesson value saved to Supabase: LESSON_ID is already the value used in
+// the results table (L1..L16).
+function saveLessonId(){
+  return (typeof LESSON_ID !== 'undefined') ? LESSON_ID : ('L' + LESSON_NUM);
+}
+
 async function saveScore(r){
   if(typeof NO_SAVE !== 'undefined' && NO_SAVE) return; // review tests do not save scores
   if(!SUPABASE_URL || !SUPABASE_ANON_KEY) return; // not configured yet: copy-score fallback
   try{
-    await fetch(SUPABASE_URL+'/rest/v1/results',{method:'POST',headers:{'apikey':SUPABASE_ANON_KEY,'Authorization':'Bearer '+SUPABASE_ANON_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({name:r.name,class:r.class,lesson:LESSON_NUM,score:r.score,correct_count:r.correct,submitted_at:new Date().toISOString()})});
+    await fetch(SUPABASE_URL+'/rest/v1/results',{method:'POST',headers:{'apikey':SUPABASE_ANON_KEY,'Authorization':'Bearer '+SUPABASE_ANON_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({name:r.name,class:r.class,book:BOOK_ID,lesson:saveLessonId(),score:r.score,correct_count:r.correct,total_count:r.total,submitted_at:new Date().toISOString()})});
   }catch(e){ /* keep the quiz working even if saving fails */ }
 }
